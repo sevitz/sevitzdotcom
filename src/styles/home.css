@@ -328,13 +328,30 @@ a {
   color: oklch(0.99 0.01 90);
 }
 
+/* The current role: too new to be a block, so it is a bar at roughly true scale (about 3vw a year)
+   with its label beside it on the page. A dotted outline holds the label so it does not float on the
+   page, and reads as "still open". Unlike the fixed tones above, the label follows the theme. */
+.tone-now {
+  flex-basis: var(--full);
+  background: none;
+  color: var(--ink);
+  border: 2px dotted var(--accent);
+  border-left: max(6px, calc(var(--w) * 3vw)) solid var(--accent);
+  /* 2px less than the other blocks on the dotted sides, so the text lines up with theirs. */
+  padding: 12px 10px 14px 12px;
+}
+
 @media (max-width: 1000px) {
   .career-block {
     padding-inline: 10px;
   }
+
+  .tone-now {
+    padding-inline: 10px 8px;
+  }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   /* Stacked rows are wide enough for the fullest wording of each field. */
   .career .company > span:not(:last-child),
   .career .dates > span:not(:last-child),
@@ -369,6 +386,11 @@ a {
   .career-role {
     margin-top: 0;
     grid-column: 1 / -1;
+  }
+
+  .tone-now {
+    border-left-width: 6px;
+    padding: 10px 12px 10px 8px;
   }
 }
 

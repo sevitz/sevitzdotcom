@@ -1,3 +1,6 @@
+// Years served since an ISO date, worked out at build time (0 before the start date).
+const yearsSince = (iso: string) => Math.max(0, (Date.now() - Date.parse(iso)) / (365.25 * 24 * 60 * 60 * 1000));
+
 export const site = {
   title: "Adrian Sevitz - Director, CTO, Nerd",
   description:
@@ -106,6 +109,9 @@ export const site = {
   // (roughly years served; eBay's one year is held at its label's width, so it stays short). Blocks run
   // end to end with no gaps; `min` is the narrowest a block may get (px) so its company and dates never wrap; `tone` picks the fill. `company`, `dates` and `role` list wording from
   // shortest to longest as [text, minimum block width in px, measured at 16px bold / 13px regular / 12px mono]: the longest that fits is shown.
+  // The current role uses tone "now": no fill, just an ember bar on its left with the label beside it. Its weight comes
+  // from its start date at each build, so the bar widens as time passes. Once it is wide enough to hold the label,
+  // give it a filled tone like the others.
   career: [
     { company: [["Accenture", 0]], min: 106, dates: [["1997 to 2006", 0]], role: [["Manager", 0]], weight: 9, tone: "taupe" },
     { company: [["eBay", 0]], min: 91, dates: [["2006/7", 0]], role: [["S. Manager", 0]], weight: 1, tone: "paper" },
@@ -132,10 +138,18 @@ export const site = {
         ["Barnett Waddingham (acquired by Howden)", 342],
       ],
       min: 104,
-      dates: [["2024 to now", 0]],
+      dates: [["2024 to 2026", 0]],
       role: [["Head of Future Technology", 0]],
       weight: 2.5,
       tone: "deep",
+    },
+    {
+      company: [["HMM", 0], ["Human Made Machine", 168]],
+      min: 112,
+      dates: [["2026 to now", 0], ["Dec 2026 to now", 110]],
+      role: [["CTO", 0]],
+      weight: yearsSince("2026-12-01"),
+      tone: "now",
     },
   ],
 

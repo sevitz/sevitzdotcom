@@ -24,6 +24,10 @@ const css = career
     })
   )
   .join("");
+
+// The widest a block's label gets: its largest wording threshold plus the block's padding and bar.
+// Only the "now" tone uses it, as the width it takes when there is room (it has too little weight to earn any).
+const full = (job: (typeof career)[number]) => Math.max(...[...job.company, ...job.dates, ...job.role].map(([, min]) => min)) + 30;
 ---
 
 <section class="career" aria-labelledby="career-label">
@@ -34,7 +38,7 @@ const css = career
   <ol class="career-strip">
     {
       career.map((job, i) => (
-        <li class={`career-block b${i} tone-${job.tone}`} style={`--w:${job.weight};--min:${job.min}px;container:b${i} / inline-size`}>
+        <li class={`career-block b${i} tone-${job.tone}`} style={`--w:${job.weight};--min:${job.min}px;--full:${full(job)}px;container:b${i} / inline-size`}>
           <span class="career-company company">
             {job.company.map(([text]) => (
               <span>{text}</span>
