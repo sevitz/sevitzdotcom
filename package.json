@@ -16,7 +16,7 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.3.5",
+    "astro": "^7.4.13",
     "font-awesome": "^4.7.0"
   },
   "devDependencies": {
