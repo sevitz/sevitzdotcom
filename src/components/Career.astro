@@ -42,12 +42,14 @@ const full = (job: (typeof career)[number]) => Math.max(...[...job.company, ...j
       career.map((job, i) => (
         <li class={`career-block b${i} tone-${job.tone}`} style={`--w:${job.weight};--min:${job.min}px;--full:${full(job)}px;container:b${i} / inline-size`}>
           <a class="career-link" href={job.href} target="_blank" rel="noopener">
-            <span class="career-company company">
-              {job.company.map(([text]) => (
-                <span>{text}</span>
-              ))}
+            <span class="career-name">
+              <span class="career-company company">
+                {job.company.map(([text]) => (
+                  <span>{text}</span>
+                ))}
+              </span>
+              <span class="career-arrow" aria-hidden="true"><ArrowUpRight /></span>
             </span>
-            <span class="career-arrow" aria-hidden="true"><ArrowUpRight /></span>
             <span class="sr-only"> (opens in a new tab)</span>
           </a>
           <span class="career-dates dates">

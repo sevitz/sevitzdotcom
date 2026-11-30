@@ -286,23 +286,48 @@ a {
   line-height: 1.15;
 }
 
-/* The company name links to its website. It looks the same as plain text until hover or focus,
-   when it underlines and an arrow appears after it. The arrow is positioned so it takes no width,
-   leaving the wording-fit thresholds above unchanged. */
-.career-link {
+/* The company name links to its website, and the link is stretched over the whole block so anywhere
+   in it is clickable. At rest it looks like plain text; on hover or keyboard focus the name underlines
+   and an arrow appears after it. The arrow is positioned so it takes no width, leaving the wording-fit
+   thresholds above unchanged. */
+.career-block {
   position: relative;
+}
+
+.career-link {
   /* Flex, so the link adds no line box of its own around the name. */
   display: flex;
-  width: fit-content;
-  max-width: 100%;
+  min-width: 0;
   color: inherit;
   text-decoration: none;
 }
 
+.career-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* The current role's bar and dotted edge are borders, so stretch over them too. */
+.tone-now .career-link::before {
+  inset: -2px;
+  left: calc(-1 * var(--bar));
+}
+
 .career-link:focus-visible {
-  /* The page's ember focus ring would vanish on the ember blocks. */
-  outline-color: currentColor;
-  outline-offset: 2px;
+  outline: none;
+}
+
+.career-link:focus-visible::before {
+  /* In the block's own text colour: the page's ember focus ring would vanish on the ember blocks. */
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+
+.career-name {
+  position: relative;
+  display: flex;
+  min-width: 0;
 }
 
 .career-arrow {
@@ -392,11 +417,12 @@ a {
    with its label beside it on the page. A dotted outline holds the label so it does not float on the
    page, and reads as "still open". Unlike the fixed tones above, the label follows the theme. */
 .tone-now {
+  --bar: max(6px, calc(var(--w) * 3vw));
   flex-basis: var(--full);
   background: none;
   color: var(--ink);
   border: 2px dotted var(--accent);
-  border-left: max(6px, calc(var(--w) * 3vw)) solid var(--accent);
+  border-left: var(--bar) solid var(--accent);
   /* 2px less than the other blocks on the dotted sides, so the text lines up with theirs. */
   padding: 12px 10px 14px 12px;
 }
@@ -449,7 +475,7 @@ a {
   }
 
   .tone-now {
-    border-left-width: 6px;
+    --bar: 6px;
     padding: 10px 12px 10px 8px;
   }
 }
