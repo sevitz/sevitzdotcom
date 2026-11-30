@@ -1,5 +1,6 @@
 ---
 import { site } from "../data/site";
+import ArrowUpRight from "./ArrowUpRight.astro";
 
 const { career, links } = site;
 
@@ -25,9 +26,10 @@ const css = career
   )
   .join("");
 
-// The widest a block's label gets: its largest wording threshold plus the block's padding and bar.
-// Only the "now" tone uses it, as the width it takes when there is room (it has too little weight to earn any).
-const full = (job: (typeof career)[number]) => Math.max(...[...job.company, ...job.dates, ...job.role].map(([, min]) => min)) + 30;
+// The widest a block's label gets: its largest wording threshold plus the block's padding and bar, and room for
+// the hover arrow after the company name. Only the "now" tone uses it, as the width it takes when there is room
+// (it has too little weight to earn any).
+const full = (job: (typeof career)[number]) => Math.max(...[...job.company, ...job.dates, ...job.role].map(([, min]) => min)) + 46;
 ---
 
 <section class="career" aria-labelledby="career-label">
@@ -39,11 +41,15 @@ const full = (job: (typeof career)[number]) => Math.max(...[...job.company, ...j
     {
       career.map((job, i) => (
         <li class={`career-block b${i} tone-${job.tone}`} style={`--w:${job.weight};--min:${job.min}px;--full:${full(job)}px;container:b${i} / inline-size`}>
-          <span class="career-company company">
-            {job.company.map(([text]) => (
-              <span>{text}</span>
-            ))}
-          </span>
+          <a class="career-link" href={job.href} target="_blank" rel="noopener">
+            <span class="career-company company">
+              {job.company.map(([text]) => (
+                <span>{text}</span>
+              ))}
+            </span>
+            <span class="career-arrow" aria-hidden="true"><ArrowUpRight /></span>
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
           <span class="career-dates dates">
             {job.dates.map(([text]) => (
               <span>{text}</span>

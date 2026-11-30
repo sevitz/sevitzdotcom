@@ -112,12 +112,14 @@ export const site = {
   // The current role uses tone "now": no fill, just an ember bar on its left with the label beside it. Its weight comes
   // from its start date at each build, so the bar widens as time passes. Once it is wide enough to hold the label,
   // give it a filled tone like the others.
+  // `href` is the company's current website; the company name links to it in a new tab.
   career: [
-    { company: [["Accenture", 0]], min: 106, dates: [["1997 to 2006", 0]], role: [["Manager", 0]], weight: 9, tone: "taupe" },
-    { company: [["eBay", 0]], min: 91, dates: [["2006/7", 0]], role: [["S. Manager", 0]], weight: 1, tone: "paper" },
-    { company: [["vzaar", 0], ["vzaar (acquired by DaCast)", 216]], min: 111, dates: [["2007 to 2019", 0]], role: [["Co-founder & CTPO", 0], ["Co-founder, CTPO & CEO", 153]], weight: 13, tone: "accent" },
+    { company: [["Accenture", 0]], href: "https://www.accenture.com/", min: 106, dates: [["1997 to 2006", 0]], role: [["Manager", 0]], weight: 9, tone: "taupe" },
+    { company: [["eBay", 0]], href: "https://www.ebay.co.uk/", min: 91, dates: [["2006/7", 0]], role: [["S. Manager", 0]], weight: 1, tone: "paper" },
+    { company: [["vzaar", 0], ["vzaar (acquired by DaCast)", 216]], href: "https://www.dacast.com/", min: 111, dates: [["2007 to 2019", 0]], role: [["Co-founder & CTPO", 0], ["Co-founder, CTPO & CEO", 153]], weight: 13, tone: "accent" },
     {
       company: [["Smart Pension", 0]],
+      href: "https://www.smart.co/",
       min: 138,
       dates: [["2020 to 2024", 0]],
       role: [
@@ -137,6 +139,7 @@ export const site = {
         ["Howden (Barnett Waddingham)", 246],
         ["Barnett Waddingham (acquired by Howden)", 342],
       ],
+      href: "https://www.howdengroup.com/uk-en/barnett-waddingham",
       min: 104,
       dates: [["2024 to 2026", 0]],
       role: [["Head of Future Technology", 0]],
@@ -145,6 +148,7 @@ export const site = {
     },
     {
       company: [["HMM", 0], ["Human Made Machine", 168]],
+      href: "https://www.humanmademachine.com/",
       min: 112,
       dates: [["2026 to now", 0], ["Dec 2026 to now", 110]],
       role: [["CTO", 0]],
