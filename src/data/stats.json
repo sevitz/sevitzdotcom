@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:59:28.337Z",
+  "generatedAt": "2026-12-14T22:46:42.685Z",
   "totals": {
     "repos": 18,
-    "commits": 1952,
-    "loc": 191803
+    "commits": 2047,
+    "loc": 199766
   },
   "weeks": [
     {
@@ -164,9 +164,21 @@
     },
     {
       "start": "2026-11-30",
-      "added": 12,
-      "removed": 1,
-      "loc": 191803
+      "added": 3802,
+      "removed": 806,
+      "loc": 194788
+    },
+    {
+      "start": "2026-12-07",
+      "added": 5351,
+      "removed": 433,
+      "loc": 199706
+    },
+    {
+      "start": "2026-12-14",
+      "added": 105,
+      "removed": 45,
+      "loc": 199766
     }
   ],
   "repos": [
@@ -176,9 +188,9 @@
       "visibility": "private",
       "url": "https://noamelia.sevitz.com",
       "desc": "School tracker for the kids",
-      "updated": "2026-11-24T20:57:35.000Z",
-      "commits": 241,
-      "loc": 48540,
+      "updated": "2026-12-09T23:17:09.000Z",
+      "commits": 246,
+      "loc": 49854,
       "weekly": [
         {
           "added": 0,
@@ -287,6 +299,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 1378,
+          "removed": 64
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -295,9 +315,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "Home automation and general home-tech: setup docs, reference notes, and scripts",
-      "updated": "2026-11-22T13:09:03.000Z",
-      "commits": 530,
-      "loc": 27514,
+      "updated": "2026-12-14T19:03:17.000Z",
+      "commits": 566,
+      "loc": 30475,
       "weekly": [
         {
           "added": 0,
@@ -404,8 +424,16 @@
           "removed": 0
         },
         {
-          "added": 0,
-          "removed": 0
+          "added": 2137,
+          "removed": 399
+        },
+        {
+          "added": 1407,
+          "removed": 191
+        },
+        {
+          "added": 21,
+          "removed": 14
         }
       ]
     },
@@ -415,9 +443,9 @@
       "visibility": "private",
       "url": "https://wordanator.sevitz.com",
       "desc": "Test for my kids to learn new words",
-      "updated": "2026-11-22T13:55:05.000Z",
-      "commits": 135,
-      "loc": 21130,
+      "updated": "2026-12-08T23:21:33.000Z",
+      "commits": 137,
+      "loc": 21148,
       "weekly": [
         {
           "added": 0,
@@ -526,6 +554,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 26,
+          "removed": 8
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -534,9 +570,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "Cloudflare Workers bots",
-      "updated": "2026-11-26T15:41:09.000Z",
-      "commits": 151,
-      "loc": 18133,
+      "updated": "2026-12-09T23:19:36.000Z",
+      "commits": 157,
+      "loc": 20039,
       "weekly": [
         {
           "added": 0,
@@ -645,6 +681,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 1976,
+          "removed": 70
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -654,9 +698,9 @@
       "visibility": "private",
       "url": "https://recaipe.sevitz.com",
       "desc": "The current working version of a recipe, and how it got that way. Web viewer plus MCP server on Cloudflare Workers.",
-      "updated": "2026-11-24T03:20:27.000Z",
-      "commits": 64,
-      "loc": 11677,
+      "updated": "2026-12-04T17:54:38.000Z",
+      "commits": 67,
+      "loc": 12508,
       "weekly": [
         {
           "added": 0,
@@ -763,6 +807,14 @@
           "removed": 20
         },
         {
+          "added": 892,
+          "removed": 61
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
           "added": 0,
           "removed": 0
         }
@@ -774,9 +826,9 @@
       "visibility": "private",
       "url": "https://ledger.sevitz.com",
       "desc": "Cost sharing app to split costs with friends and family",
-      "updated": "2026-11-25T18:58:59.000Z",
-      "commits": 78,
-      "loc": 8302,
+      "updated": "2026-12-08T23:21:18.000Z",
+      "commits": 80,
+      "loc": 8331,
       "weekly": [
         {
           "added": 0,
@@ -881,6 +933,14 @@
         {
           "added": 65,
           "removed": 13
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 32,
+          "removed": 3
         },
         {
           "added": 0,
@@ -1006,6 +1066,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1015,9 +1083,9 @@
       "visibility": "private",
       "url": "https://auth.sevitz.com",
       "desc": "Single sign-on portal for the sevitz app family",
-      "updated": "2026-11-17T10:31:32.000Z",
-      "commits": 55,
-      "loc": 7437,
+      "updated": "2026-12-12T19:45:04.000Z",
+      "commits": 56,
+      "loc": 7454,
       "weekly": [
         {
           "added": 0,
@@ -1122,6 +1190,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 20,
+          "removed": 3
         },
         {
           "added": 0,
@@ -1245,6 +1321,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1255,9 +1339,9 @@
       "url": "https://sevitz.com",
       "github": "https://github.com/sevitz/sevitzdotcom",
       "desc": "Putting the Sev in the Dot",
-      "updated": "2026-10-22T21:26:14.000Z",
-      "commits": 160,
-      "loc": 6923,
+      "updated": "2026-11-30T22:47:29.000Z",
+      "commits": 165,
+      "loc": 7112,
       "weekly": [
         {
           "added": 0,
@@ -1358,6 +1442,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 483,
+          "removed": 294
         },
         {
           "added": 0,
@@ -1485,6 +1577,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1493,9 +1593,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "Cloudflare Workers for the home network: hub, speed check, IP updater and sensors",
-      "updated": "2026-11-18T22:48:15.000Z",
-      "commits": 146,
-      "loc": 5737,
+      "updated": "2026-12-14T06:44:56.000Z",
+      "commits": 158,
+      "loc": 5939,
       "weekly": [
         {
           "added": 0,
@@ -1604,6 +1704,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 207,
+          "removed": 41
+        },
+        {
+          "added": 66,
+          "removed": 30
         }
       ]
     },
@@ -1611,9 +1719,9 @@
       "label": "Sandwich",
       "kind": "repo",
       "visibility": "private",
-      "updated": "2026-10-15T13:18:51.000Z",
-      "commits": 34,
-      "loc": 5286,
+      "updated": "2026-11-30T22:25:57.000Z",
+      "commits": 39,
+      "loc": 5441,
       "weekly": [
         {
           "added": 0,
@@ -1720,6 +1828,14 @@
           "removed": 0
         },
         {
+          "added": 200,
+          "removed": 45
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
           "added": 0,
           "removed": 0
         }
@@ -1730,9 +1846,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "My Claude skills and agents",
-      "updated": "2026-11-30T03:28:53.000Z",
-      "commits": 103,
-      "loc": 3442,
+      "updated": "2026-12-14T03:00:09.000Z",
+      "commits": 121,
+      "loc": 3783,
       "weekly": [
         {
           "added": 0,
@@ -1839,7 +1955,15 @@
           "removed": 13
         },
         {
-          "added": 12,
+          "added": 90,
+          "removed": 7
+        },
+        {
+          "added": 305,
+          "removed": 53
+        },
+        {
+          "added": 18,
           "removed": 1
         }
       ]
@@ -1960,6 +2084,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -2055,6 +2187,14 @@
         {
           "added": 41,
           "removed": 21
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -2200,6 +2340,14 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -2319,90 +2467,28 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     }
   ],
   "contributions": {
-    "total": 2185,
-    "repoCount": 20,
+    "total": 2325,
+    "repoCount": 21,
     "breakdown": {
-      "commits": 1731,
-      "pullRequests": 420,
-      "issues": 30,
+      "commits": 1842,
+      "pullRequests": 448,
+      "issues": 31,
       "reviews": 0
     },
     "calendar": [
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-15",
         "count": 0,
@@ -4155,20 +4241,90 @@
       },
       {
         "date": "2026-11-30",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2026-12-01",
         "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 15,
+        "level": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 31,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-12-13",
+        "count": 17,
+        "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 9,
         "level": 1
       }
     ]
   },
   "claudeGithub": {
     "since": "2026-07-31",
-    "prs": 404,
-    "merged": 398,
-    "cloudPrs": 41,
-    "cloudSessions": 31,
+    "prs": 430,
+    "merged": 424,
+    "cloudPrs": 42,
+    "cloudSessions": 34,
     "repos": 15,
-    "coAuthoredCommits": 1292,
-    "commits": 1952,
+    "coAuthoredCommits": 1354,
+    "commits": 2047,
     "weeks": [
       {
         "start": "2026-07-27",
@@ -4262,7 +4418,17 @@
       },
       {
         "start": "2026-11-30",
-        "local": 0,
+        "local": 8,
+        "cloud": 1
+      },
+      {
+        "start": "2026-12-07",
+        "local": 16,
+        "cloud": 0
+      },
+      {
+        "start": "2026-12-14",
+        "local": 1,
         "cloud": 0
       }
     ]
