@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T22:46:42.685Z",
+  "generatedAt": "2026-12-21T13:04:38.525Z",
   "totals": {
     "repos": 18,
-    "commits": 2047,
-    "loc": 199766
+    "commits": 2062,
+    "loc": 200609
   },
   "weeks": [
     {
@@ -176,9 +176,15 @@
     },
     {
       "start": "2026-12-14",
-      "added": 105,
-      "removed": 45,
-      "loc": 199766
+      "added": 997,
+      "removed": 111,
+      "loc": 200592
+    },
+    {
+      "start": "2026-12-21",
+      "added": 18,
+      "removed": 1,
+      "loc": 200609
     }
   ],
   "repos": [
@@ -307,6 +313,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -315,9 +325,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "Home automation and general home-tech: setup docs, reference notes, and scripts",
-      "updated": "2026-12-14T19:03:17.000Z",
-      "commits": 566,
-      "loc": 30475,
+      "updated": "2026-12-20T08:33:18.000Z",
+      "commits": 574,
+      "loc": 31217,
       "weekly": [
         {
           "added": 0,
@@ -432,8 +442,12 @@
           "removed": 191
         },
         {
-          "added": 21,
-          "removed": 14
+          "added": 823,
+          "removed": 74
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -558,6 +572,10 @@
         {
           "added": 26,
           "removed": 8
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -689,6 +707,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -809,6 +831,10 @@
         {
           "added": 892,
           "removed": 61
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -945,6 +971,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1058,6 +1088,10 @@
         {
           "added": 41,
           "removed": 3
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -1202,6 +1236,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1293,6 +1331,10 @@
         {
           "added": 381,
           "removed": 80
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -1458,6 +1500,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1569,6 +1615,10 @@
         {
           "added": 162,
           "removed": 5
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -1712,6 +1762,10 @@
         {
           "added": 66,
           "removed": 30
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1838,6 +1892,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -1846,9 +1904,9 @@
       "kind": "repo",
       "visibility": "private",
       "desc": "My Claude skills and agents",
-      "updated": "2026-12-14T03:00:09.000Z",
-      "commits": 121,
-      "loc": 3783,
+      "updated": "2026-12-21T03:00:11.000Z",
+      "commits": 128,
+      "loc": 3884,
       "weekly": [
         {
           "added": 0,
@@ -1961,6 +2019,10 @@
         {
           "added": 305,
           "removed": 53
+        },
+        {
+          "added": 108,
+          "removed": 7
         },
         {
           "added": 18,
@@ -2092,6 +2154,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -2187,6 +2253,10 @@
         {
           "added": 41,
           "removed": 21
+        },
+        {
+          "added": 0,
+          "removed": 0
         },
         {
           "added": 0,
@@ -2348,6 +2418,10 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     },
@@ -2475,55 +2549,24 @@
         {
           "added": 0,
           "removed": 0
+        },
+        {
+          "added": 0,
+          "removed": 0
         }
       ]
     }
   ],
   "contributions": {
-    "total": 2325,
-    "repoCount": 21,
+    "total": 2363,
+    "repoCount": 22,
     "breakdown": {
-      "commits": 1842,
-      "pullRequests": 448,
+      "commits": 1876,
+      "pullRequests": 452,
       "issues": 31,
       "reviews": 0
     },
     "calendar": [
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-19",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-22",
         "count": 0,
@@ -4271,7 +4314,7 @@
       },
       {
         "date": "2026-12-06",
-        "count": 9,
+        "count": 15,
         "level": 1
       },
       {
@@ -4281,8 +4324,8 @@
       },
       {
         "date": "2026-12-08",
-        "count": 31,
-        "level": 1
+        "count": 39,
+        "level": 2
       },
       {
         "date": "2026-12-09",
@@ -4313,18 +4356,53 @@
         "date": "2026-12-14",
         "count": 9,
         "level": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-16",
+        "count": 11,
+        "level": 1
+      },
+      {
+        "date": "2026-12-17",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-18",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-19",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 5,
+        "level": 1
+      },
+      {
+        "date": "2026-12-21",
+        "count": 1,
+        "level": 1
       }
     ]
   },
   "claudeGithub": {
     "since": "2026-07-31",
-    "prs": 430,
-    "merged": 424,
+    "prs": 431,
+    "merged": 425,
     "cloudPrs": 42,
     "cloudSessions": 34,
     "repos": 15,
-    "coAuthoredCommits": 1354,
-    "commits": 2047,
+    "coAuthoredCommits": 1360,
+    "commits": 2062,
     "weeks": [
       {
         "start": "2026-07-27",
@@ -4428,7 +4506,12 @@
       },
       {
         "start": "2026-12-14",
-        "local": 1,
+        "local": 2,
+        "cloud": 0
+      },
+      {
+        "start": "2026-12-21",
+        "local": 0,
         "cloud": 0
       }
     ]
